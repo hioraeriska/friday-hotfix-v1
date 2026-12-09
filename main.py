@@ -3,7 +3,9 @@
 
 import os
 
-LINE = "fix: Friday deploy broke the cart; reverted it, checkout works and the weekend can start"
+LINE_HEAD = "fix: Friday deploy broke the cart; reverted it, "
+LINE_TAIL = "checkout works and the weekend can start"
+LINE = LINE_HEAD + LINE_TAIL
 
 
 def main():
